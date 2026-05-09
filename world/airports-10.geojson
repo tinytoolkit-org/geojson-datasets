@@ -1,0 +1,15 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    { "type": "Feature", "properties": { "name": "London Heathrow Airport", "iata": "LHR", "country": "GBR", "elevation": 83 }, "geometry": { "type": "Point", "coordinates": [ -0.4543, 51.4700 ] } },
+    { "type": "Feature", "properties": { "name": "John F. Kennedy International Airport", "iata": "JFK", "country": "USA", "elevation": 13 }, "geometry": { "type": "Point", "coordinates": [ -73.7781, 40.6413 ] } },
+    { "type": "Feature", "properties": { "name": "Tokyo Haneda Airport", "iata": "HND", "country": "JPN", "elevation": 21 }, "geometry": { "type": "Point", "coordinates": [ 139.7798, 35.5494 ] } },
+    { "type": "Feature", "properties": { "name": "Dubai International Airport", "iata": "DXB", "country": "ARE", "elevation": 62 }, "geometry": { "type": "Point", "coordinates": [ 55.3644, 25.2532 ] } },
+    { "type": "Feature", "properties": { "name": "Charles de Gaulle Airport", "iata": "CDG", "country": "FRA", "elevation": 392 }, "geometry": { "type": "Point", "coordinates": [ 2.5479, 49.0097 ] } },
+    { "type": "Feature", "properties": { "name": "Singapore Changi Airport", "iata": "SIN", "country": "SGP", "elevation": 22 }, "geometry": { "type": "Point", "coordinates": [ 103.9915, 1.3644 ] } },
+    { "type": "Feature", "properties": { "name": "Amsterdam Airport Schiphol", "iata": "AMS", "country": "NLD", "elevation": -11 }, "geometry": { "type": "Point", "coordinates": [ 4.7683, 52.3105 ] } },
+    { "type": "Feature", "properties": { "name": "Beijing Capital International Airport", "iata": "PEK", "country": "CHN", "elevation": 116 }, "geometry": { "type": "Point", "coordinates": [ 116.5871, 40.0799 ] } },
+    { "type": "Feature", "properties": { "name": "Frankfurt Airport", "iata": "FRA", "country": "DEU", "elevation": 364 }, "geometry": { "type": "Point", "coordinates": [ 8.5622, 50.0379 ] } },
+    { "type": "Feature", "properties": { "name": "Hong Kong International Airport", "iata": "HKG", "country": "HKG", "elevation": 28 }, "geometry": { "type": "Point", "coordinates": [ 113.9145, 22.3080 ] } }
+  ]
+}
